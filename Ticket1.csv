@@ -1,0 +1,21 @@
+﻿TicketID;Type;Price;ValidityPeriod;Name
+1;All Access Pass;5.49;20.09.2025;Wave Festival
+2;Student Ticket;0.89;09.09.2025;EchoWave Festival
+3;Golden Circle;34.99;14.10.2025;EchoWave Festival
+4;Day Ticket;1.29;07.07.2025;Novum
+5;Day Ticket;4.99;06.09.2025;Skyline Sessions
+6;VIP Pass;15.99;27.08.2025;Sessions
+7;Student Ticket;3.49;29.08.2025;Pulse Grove
+8;Golden Circle;39.99;26.04.2025;Great Festival
+9;VIP Pass;5.49;27.07.2025;PrismSound
+10;VIP Pass;3.99;06.08.2025;EchoWave Festival
+11;Student Ticket;29.99;06.05.2025;NovaBeat
+12;Day Ticket;14.99;07.05.2025;Wildfire Sound Fest
+13;All Access Pass;5.49;09.08.2025;NovaBeat
+14;Student Ticket;1.29;25.08.2025;Novum
+15;VIP Pass;24.99;03.07.2025;NovaBeat
+16;Day Ticket;34.99;17.08.2025;Pulse Grove
+17;All Access Pass;12.99;06.07.2025;Wave Festival
+18;Weekend Pass;349.99;25.09.2025;Pulse Grove
+19;Day Ticket;8.99;12.09.2025;EchoWave Festival
+20;Early Bird Ticket;12.99;29.08.2025;PrismSound
